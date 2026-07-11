@@ -1,5 +1,7 @@
 ## Hi there 👋
 This is my fighub accout
+hi
+i am going to clone my repo
 
 <!--
 **udayanga404/udayanga404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
